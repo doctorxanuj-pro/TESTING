@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TESTER — Logo Preview</title>
+  <style>
+    :root {
+      --bg-dark-1: #0B0F19;
+      --bg-dark-2: #111827;
+      --bg-light-1: #ffffff;
+      --bg-light-2: #f8fafc;
+      --gold-1: #F5D67B;
+      --gold-2: #E8C253;
+      --gold-3: #D4AF37;
+      --ink-dark: #0B0F19;
+      --ink-light: #F8FAFC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, -apple-system, Segoe UI, Roboto, system-ui, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--ink-light);
+      background: linear-gradient(135deg, var(--bg-dark-1), var(--bg-dark-2));
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+    header h1 { font-size: 28px; margin: 0; letter-spacing: 0.06em; }
+    header p { margin: 0; opacity: 0.8; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+    }
+    .panel {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(212,175,55,0.28);
+    }
+    .panel .wrap {
+      padding: 18px;
+    }
+    .panel h2 {
+      margin: 0 0 8px 0;
+      font-size: 16px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .panel.light { background: linear-gradient(135deg, var(--bg-light-1), var(--bg-light-2)); color: var(--ink-dark); }
+    .panel.dark { background: linear-gradient(135deg, var(--bg-dark-1), var(--bg-dark-2)); color: var(--ink-light); }
+
+    .stage {
+      display: grid;
+      place-items: center;
+      height: 180px;
+      padding: 12px;
+      background: rgba(255,255,255,0.04);
+      border-radius: 10px;
+      border: 1px dashed rgba(148,163,184,0.28);
+    }
+    .stage.tall { height: 220px; }
+
+    .note {
+      font-size: 12px;
+      opacity: 0.7;
+      margin-top: 8px;
+    }
+
+    .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .token { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid rgba(212,175,55,0.4); background: rgba(212,175,55,0.08); }
+
+    img { max-width: 100%; height: auto; display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png" alt="TESTER favicon" width="32" height="32" />
+      <div>
+        <h1>TESTER — Brand Assets Preview</h1>
+        <p>TESTERANUJ · External PNG logo preview</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="panel light">
+        <div class="wrap">
+          <h2>Horizontal Logo — Light</h2>
+          <div class="stage tall">
+            <img src="https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png" alt="TESTER logo (external PNG)" width="320" />
+          </div>
+          <div class="row note">
+            <span class="token">https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel dark">
+        <div class="wrap">
+          <h2>Horizontal Logo — Dark</h2>
+          <div class="stage tall">
+            <img src="https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png" alt="TESTER logo (external PNG)" width="320" />
+          </div>
+          <div class="row note">
+            <span class="token">https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel light">
+        <div class="wrap">
+          <h2>Monogram — Light</h2>
+          <div class="stage">
+            <img src="https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png" alt="TESTER logo (external PNG)" width="96" />
+          </div>
+          <div class="row note">
+            <span class="token">https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel dark">
+        <div class="wrap">
+          <h2>Monogram — Dark</h2>
+          <div class="stage">
+            <img src="https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png" alt="TESTER logo (external PNG)" width="96" />
+          </div>
+          <div class="row note">
+            <span class="token">https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel light">
+        <div class="wrap">
+          <h2>Favicon (Preview)</h2>
+          <div class="stage">
+            <img src="https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png" alt="TESTER favicon (external PNG)" width="64" height="64" />
+          </div>
+          <div class="row note">
+            <span class="token">https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- STUDY LOGOS (using external PNG) -->
+      <div class="panel light">
+        <div class="wrap">
+          <h2>Study Horizontal — Light</h2>
+          <div class="stage tall">
+            <img src="https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png" alt="TESTER study logo (external PNG)" width="320" />
+          </div>
+          <div class="row note">
+            <span class="token">https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel dark">
+        <div class="wrap">
+          <h2>Study Horizontal — Dark</h2>
+          <div class="stage tall">
+            <img src="https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png" alt="TESTER study logo (external PNG)" width="320" />
+          </div>
+          <div class="row note">
+            <span class="token">https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel light">
+        <div class="wrap">
+          <h2>Study Icon — Light</h2>
+          <div class="stage">
+            <img src="https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png" alt="TESTER study icon (external PNG)" width="96" />
+          </div>
+          <div class="row note">
+            <span class="token">https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel dark">
+        <div class="wrap">
+          <h2>Study Icon — Dark</h2>
+          <div class="stage">
+            <img src="https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png" alt="TESTER study icon (external PNG)" width="96" />
+          </div>
+          <div class="row note">
+            <span class="token">https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel light">
+        <div class="wrap">
+          <h2>Study Favicon (Preview)</h2>
+          <div class="stage">
+            <img src="https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png" alt="TESTER study favicon (external PNG)" width="64" height="64" />
+          </div>
+          <div class="row note">
+            <span class="token">https://imgvb.com/images/2025/09/07/4d396afcf420fb8b058443c82e62c305.png</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
+

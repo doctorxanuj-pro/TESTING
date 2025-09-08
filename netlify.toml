@@ -1,0 +1,32 @@
+[functions]
+  node_bundler = "esbuild"
+
+# Configure environment for build and secrets scanning
+[build.environment]
+  # These values are expected to appear in client bundles or code and are not sensitive
+  SECRETS_SCAN_OMIT_KEYS = "VITE_SUPABASE_ANON_KEY,SUPABASE_URL,VITE_SUPABASE_URL,SUPABASE_TABLE_LOGIN_TOKENS"
+  # Exclude the Telegram bot folder from secrets scanning (not part of the Netlify site)
+  SECRETS_SCAN_OMIT_PATHS = "telegram_bot/**"
+
+# Optional: expose function under /api path for cleaner URL
+[[redirects]]
+  from = "/api/verify-token"
+  to = "/.netlify/functions/verify-token"
+  status = 200
+
+[[redirects]]
+  from = "/api/upsert-user"
+  to = "/.netlify/functions/upsert-user"
+  status = 200
+
+[[redirects]]
+  from = "/api/drive-upload"
+  to = "/.netlify/functions/drive-upload"
+  status = 200
+
+# SPA fallback: send all non-file routes to index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
